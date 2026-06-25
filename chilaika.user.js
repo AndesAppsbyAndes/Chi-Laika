@@ -7,6 +7,7 @@
 // @match        *://://geo-fs.com*
 // @match        *://*.://geo-fs.com*
 // @match        *://://geo-fs.com?*
+// @match        https://www.geo-fs.com/geofs.php?v=3.9
 // @match        *://*.://geo-fs.com?*
 // @run-at       document-end
 // @grant        none
@@ -16,7 +17,7 @@
     'use strict';
 
     const HOVERBUS_ID = "chilaika_8888"; 
-    const MODEL_URL = "https://githubusercontent.com";
+    const MODEL_URL = "https://raw.githubusercontent.com/AndesAppsbyAndes/Chi-Laika/refs/heads/main/Silver.glb";
     let baseHoverHeight = 15; 
 
     const hoverbusDefinition = {
